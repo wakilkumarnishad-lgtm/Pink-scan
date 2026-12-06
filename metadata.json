@@ -1,0 +1,6 @@
+{
+  "name": "PinkScan",
+  "description": "Privacy-first document scanner, image-to-PDF maker, on-device OCR, and PDF toolkit with a signature pink design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

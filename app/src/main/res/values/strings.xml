@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">PinkScan</string>
+    <string name="greeting_subtitle">What would you like to create today?</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_documents">Documents</string>
+    <string name="nav_tools">Tools</string>
+    <string name="nav_settings">Settings</string>
+    <string name="action_scan_document">Scan Document</string>
+    <string name="action_images_to_pdf">Images to PDF</string>
+    <string name="action_create_pdf">Create PDF</string>
+    <string name="action_import_files">Import Files</string>
+    <string name="camera_permission_title">Camera Access Required</string>
+    <string name="camera_permission_rationale">PinkScan uses your camera locally on your device to capture physical documents. You can also import photos from your gallery without camera access.</string>
+    <string name="privacy_notice_summary">All scanning, PDF creation, editing, and OCR happen 100% locally on your device. Your documents are never uploaded to external servers.</string>
+</resources>
